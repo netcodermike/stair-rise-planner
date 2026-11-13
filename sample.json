@@ -1,0 +1,7 @@
+{
+  "height": 240,
+  "run": 350,
+  "minRise": 16,
+  "maxRise": 20,
+  "minTread": 25
+}

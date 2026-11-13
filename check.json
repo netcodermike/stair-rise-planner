@@ -1,0 +1,10 @@
+{
+  "command": [
+    "node",
+    "app.mjs"
+  ],
+  "expected": {
+    "choices": 4,
+    "recommendedRisers": 13
+  }
+}
